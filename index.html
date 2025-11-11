@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoMart - Jual Beli Mobil Terpercaya</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🚗 AutoMart</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#mobil">Mobil</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Temukan Mobil Impian Anda</h1>
+            <p>Koleksi mobil berkualitas dengan harga terbaik</p>
+            <a href="#mobil" class="btn-primary">Lihat Koleksi</a>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <h2>Filter Mobil</h2>
+            <div class="filter-tabs">
+                <input type="radio" name="filter" id="semua" checked>
+                <input type="radio" name="filter" id="sedan">
+                <input type="radio" name="filter" id="suv">
+                <input type="radio" name="filter" id="mpv">
+                
+                <div class="tab-labels">
+                    <label for="semua" class="tab-label">Semua</label>
+                    <label for="sedan" class="tab-label">Sedan</label>
+                    <label for="suv" class="tab-label">SUV</label>
+                    <label for="mpv" class="tab-label">MPV</label>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cars Grid -->
+    <section id="mobil" class="cars-section">
+        <div class="container">
+            <div class="cars-grid">
+                <!-- Car 1 - Sedan -->
+                <div class="car-card sedan">
+                    <div class="car-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <div class="car-badge">Sedan</div>
+                    </div>
+                    <div class="car-info">
+                        <h3>Honda Civic 2023</h3>
+                        <p class="car-price">Rp 550.000.000</p>
+                        <ul class="car-specs">
+                            <li>📅 2023</li>
+                            <li>⚙️ Automatic</li>
+                            <li>⛽ Bensin</li>
+                        </ul>
+                        <a href="#detail-1" class="btn-detail">Lihat Detail</a>
+                    </div>
+                </div>
+
+                <!-- Car 2 - SUV -->
+                <div class="car-card suv">
+                    <div class="car-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <div class="car-badge">SUV</div>
+                    </div>
+                    <div class="car-info">
+                        <h3>Toyota Fortuner 2022</h3>
+                        <p class="car-price">Rp 650.000.000</p>
+                        <ul class="car-specs">
+                            <li>📅 2022</li>
+                            <li>⚙️ Automatic</li>
+                            <li>⛽ Diesel</li>
+                        </ul>
+                        <a href="#detail-2" class="btn-detail">Lihat Detail</a>
+                    </div>
+                </div>
+
+                <!-- Car 3 - MPV -->
+                <div class="car-card mpv">
+                    <div class="car-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <div class="car-badge">MPV</div>
+                    </div>
+                    <div class="car-info">
+                        <h3>Toyota Avanza 2023</h3>
+                        <p class="car-price">Rp 280.000.000</p>
+                        <ul class="car-specs">
+                            <li>📅 2023</li>
+                            <li>⚙️ Manual</li>
+                            <li>⛽ Bensin</li>
+                        </ul>
+                        <a href="#detail-3" class="btn-detail">Lihat Detail</a>
+                    </div>
+                </div>
+
+                <!-- Car 4 - Sedan -->
+                <div class="car-card sedan">
+                    <div class="car-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <div class="car-badge">Sedan</div>
+                    </div>
+                    <div class="car-info">
+                        <h3>Mercedes-Benz C-Class</h3>
+                        <p class="car-price">Rp 950.000.000</p>
+                        <ul class="car-specs">
+                            <li>📅 2022</li>
+                            <li>⚙️ Automatic</li>
+                            <li>⛽ Bensin</li>
+                        </ul>
+                        <a href="#detail-4" class="btn-detail">Lihat Detail</a>
+                    </div>
+                </div>
+
+                <!-- Car 5 - SUV -->
+                <div class="car-card suv">
+                    <div class="car-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                        <div class="car-badge">SUV</div>
+                    </div>
+                    <div class="car-info">
+                        <h3>Mitsubishi Pajero Sport</h3>
+                        <p class="car-price">Rp 580.000.000</p>
+                        <ul class="car-specs">
+                            <li>📅 2023</li>
+                            <li>⚙️ Automatic</li>
+                            <li>⛽ Diesel</li>
+                        </ul>
+                        <a href="#detail-5" class="btn-detail">Lihat Detail</a>
+                    </div>
+                </div>
+
+                <!-- Car 6 - MPV -->
+                <div class="car-card mpv">
+                    <div class="car-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <div class="car-badge">MPV</div>
+                    </div>
+                    <div class="car-info">
+                        <h3>Honda BR-V 2023</h3>
+                        <p class="car-price">Rp 320.000.000</p>
+                        <ul class="car-specs">
+                            <li>📅 2023</li>
+                            <li>⚙️ CVT</li>
+                            <li>⛽ Bensin</li>
+                        </ul>
+                        <a href="#detail-6" class="btn-detail">Lihat Detail</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detail Modals (using :target) -->
+    <div id="detail-1" class="modal">
+        <div class="modal-content">
+            <a href="#mobil" class="modal-close">&times;</a>
+            <h2>Honda Civic 2023</h2>
+            <div class="modal-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+            <div class="modal-details">
+                <p class="modal-price">Rp 550.000.000</p>
+                <h3>Spesifikasi:</h3>
+                <ul>
+                    <li><strong>Tahun:</strong> 2023</li>
+                    <li><strong>Transmisi:</strong> Automatic</li>
+                    <li><strong>Bahan Bakar:</strong> Bensin</li>
+                    <li><strong>Kilometer:</strong> 15.000 km</li>
+                    <li><strong>Warna:</strong> Hitam Metalik</li>
+                    <li><strong>Kapasitas Mesin:</strong> 1.5L Turbo</li>
+                </ul>
+                <h3>Fitur:</h3>
+                <ul>
+                    <li>✓ Sunroof</li>
+                    <li>✓ Leather Seats</li>
+                    <li>✓ Cruise Control</li>
+                    <li>✓ Honda Sensing</li>
+                </ul>
+                <a href="#kontak" class="btn-primary">Hubungi Kami</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="detail-2" class="modal">
+        <div class="modal-content">
+            <a href="#mobil" class="modal-close">&times;</a>
+            <h2>Toyota Fortuner 2022</h2>
+            <div class="modal-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+            <div class="modal-details">
+                <p class="modal-price">Rp 650.000.000</p>
+                <h3>Spesifikasi:</h3>
+                <ul>
+                    <li><strong>Tahun:</strong> 2022</li>
+                    <li><strong>Transmisi:</strong> Automatic</li>
+                    <li><strong>Bahan Bakar:</strong> Diesel</li>
+                    <li><strong>Kilometer:</strong> 25.000 km</li>
+                    <li><strong>Warna:</strong> Putih Mutiara</li>
+                    <li><strong>Kapasitas Mesin:</strong> 2.4L Diesel</li>
+                </ul>
+                <h3>Fitur:</h3>
+                <ul>
+                    <li>✓ 4WD System</li>
+                    <li>✓ 7 Seater</li>
+                    <li>✓ Parking Sensor</li>
+                    <li>✓ Rear Camera</li>
+                </ul>
+                <a href="#kontak" class="btn-primary">Hubungi Kami</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="detail-3" class="modal">
+        <div class="modal-content">
+            <a href="#mobil" class="modal-close">&times;</a>
+            <h2>Toyota Avanza 2023</h2>
+            <div class="modal-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+            <div class="modal-details">
+                <p class="modal-price">Rp 280.000.000</p>
+                <h3>Spesifikasi:</h3>
+                <ul>
+                    <li><strong>Tahun:</strong> 2023</li>
+                    <li><strong>Transmisi:</strong> Manual</li>
+                    <li><strong>Bahan Bakar:</strong> Bensin</li>
+                    <li><strong>Kilometer:</strong> 8.000 km</li>
+                    <li><strong>Warna:</strong> Silver</li>
+                    <li><strong>Kapasitas Mesin:</strong> 1.3L</li>
+                </ul>
+                <h3>Fitur:</h3>
+                <ul>
+                    <li>✓ 7 Seater</li>
+                    <li>✓ AC Double Blower</li>
+                    <li>✓ Audio System</li>
+                    <li>✓ Power Window</li>
+                </ul>
+                <a href="#kontak" class="btn-primary">Hubungi Kami</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="detail-4" class="modal">
+        <div class="modal-content">
+            <a href="#mobil" class="modal-close">&times;</a>
+            <h2>Mercedes-Benz C-Class</h2>
+            <div class="modal-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+            <div class="modal-details">
+                <p class="modal-price">Rp 950.000.000</p>
+                <h3>Spesifikasi:</h3>
+                <ul>
+                    <li><strong>Tahun:</strong> 2022</li>
+                    <li><strong>Transmisi:</strong> Automatic</li>
+                    <li><strong>Bahan Bakar:</strong> Bensin</li>
+                    <li><strong>Kilometer:</strong> 12.000 km</li>
+                    <li><strong>Warna:</strong> Abu-abu Metalik</li>
+                    <li><strong>Kapasitas Mesin:</strong> 2.0L Turbo</li>
+                </ul>
+                <h3>Fitur:</h3>
+                <ul>
+                    <li>✓ Premium Sound System</li>
+                    <li>✓ Panoramic Sunroof</li>
+                    <li>✓ AMG Line Package</li>
+                    <li>✓ MBUX Infotainment</li>
+                </ul>
+                <a href="#kontak" class="btn-primary">Hubungi Kami</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="detail-5" class="modal">
+        <div class="modal-content">
+            <a href="#mobil" class="modal-close">&times;</a>
+            <h2>Mitsubishi Pajero Sport</h2>
+            <div class="modal-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);"></div>
+            <div class="modal-details">
+                <p class="modal-price">Rp 580.000.000</p>
+                <h3>Spesifikasi:</h3>
+                <ul>
+                    <li><strong>Tahun:</strong> 2023</li>
+                    <li><strong>Transmisi:</strong> Automatic</li>
+                    <li><strong>Bahan Bakar:</strong> Diesel</li>
+                    <li><strong>Kilometer:</strong> 10.000 km</li>
+                    <li><strong>Warna:</strong> Merah Maroon</li>
+                    <li><strong>Kapasitas Mesin:</strong> 2.4L MIVEC Diesel</li>
+                </ul>
+                <h3>Fitur:</h3>
+                <ul>
+                    <li>✓ Super Select 4WD</li>
+                    <li>✓ Hill Start Assist</li>
+                    <li>✓ 7 Airbags</li>
+                    <li>✓ Electric Parking Brake</li>
+                </ul>
+                <a href="#kontak" class="btn-primary">Hubungi Kami</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="detail-6" class="modal">
+        <div class="modal-content">
+            <a href="#mobil" class="modal-close">&times;</a>
+            <h2>Honda BR-V 2023</h2>
+            <div class="modal-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+            <div class="modal-details">
+                <p class="modal-price">Rp 320.000.000</p>
+                <h3>Spesifikasi:</h3>
+                <ul>
+                    <li><strong>Tahun:</strong> 2023</li>
+                    <li><strong>Transmisi:</strong> CVT</li>
+                    <li><strong>Bahan Bakar:</strong> Bensin</li>
+                    <li><strong>Kilometer:</strong> 5.000 km</li>
+                    <li><strong>Warna:</strong> Biru Metalik</li>
+                    <li><strong>Kapasitas Mesin:</strong> 1.5L i-VTEC</li>
+                </ul>
+                <h3>Fitur:</h3>
+                <ul>
+                    <li>✓ 7 Seater</li>
+                    <li>✓ Honda Sensing</li>
+                    <li>✓ Touchscreen Display</li>
+                    <li>✓ Cruise Control</li>
+                </ul>
+                <a href="#kontak" class="btn-primary">Hubungi Kami</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="tentang" class="about-section">
+        <div class="container">
+            <h2>Tentang AutoMart</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">🏆</div>
+                    <h3>Terpercaya</h3>
+                    <p>Lebih dari 10 tahun pengalaman dalam industri otomotif</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">✓</div>
+                    <h3>Berkualitas</h3>
+                    <p>Semua mobil telah melalui inspeksi ketat</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">💰</div>
+                    <h3>Harga Terbaik</h3>
+                    <p>Harga kompetitif dengan berbagai pilihan pembiayaan</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🤝</div>
+                    <h3>Layanan Prima</h3>
+                    <p>Dukungan pelanggan 24/7 untuk kepuasan Anda</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontak" class="contact-section">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Informasi Kontak</h3>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <strong>Alamat</strong>
+                            <p>Jl. Sudirman No. 123, Jakarta Selatan</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <strong>Telepon</strong>
+                            <p>+62 21 1234 5678</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <strong>Email</strong>
+                            <p>info@automart.co.id</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">⏰</span>
+                        <div>
+                            <strong>Jam Operasional</strong>
+                            <p>Senin - Sabtu: 09:00 - 18:00</p>
+                            <p>Minggu: 10:00 - 16:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Kirim Pesan</h3>
+                    <form action="#kontak" method="get">
+                        <input type="text" name="nama" placeholder="Nama Lengkap" required>
+                        <input type="email" name="email" placeholder="Email" required>
+                        <input type="tel" name="telepon" placeholder="Nomor Telepon" required>
+                        <textarea name="pesan" rows="5" placeholder="Pesan Anda" required></textarea>
+                        <button type="submit" class="btn-primary">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🚗 AutoMart</h3>
+                    <p>Solusi terpercaya untuk jual beli mobil berkualitas</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Link Cepat</h4>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#mobil">Mobil</a></li>
+                        <li><a href="#tentang">Tentang</a></li>
+                        <li><a href="#kontak">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Layanan</h4>
+                    <ul>
+                        <li><a href="#mobil">Jual Mobil</a></li>
+                        <li><a href="#mobil">Beli Mobil</a></li>
+                        <li><a href="#kontak">Trade-In</a></li>
+                        <li><a href="#kontak">Pembiayaan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AutoMart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
